@@ -1,33 +1,8 @@
 [
   {
-    "title": "Scarborough girls basketball impresses with runaway win over Sanford",
-    "link": "https://www.pressherald.com/2026/12/18/scarborough-girls-basketball-impresses-with-runaway-win-over-sanford/",
-    "source": "Portland Press Herald"
-  },
-  {
     "title": "Gov.-elect Pingree nominates Emily Cain to lead finance agency",
     "link": "https://www.mainepublic.org/politics/2026-12-15/gov-elect-pingree-nominates-emily-cain-to-lead-finance-agency",
     "source": "Maine Public"
-  },
-  {
-    "title": "Maddox Meas leads Portland boys basketball past Windham in early-season test",
-    "link": "https://www.pressherald.com/2026/12/18/maddox-meas-leads-portland-boys-basketball-past-windham-in-early-season-test/",
-    "source": "Portland Press Herald"
-  },
-  {
-    "title": "Bangor&#8217;s schools cannot afford another reset",
-    "link": "https://www.bangordailynews.com/2026/12/19/opinion/opinion-contributor/bangor-schools-cannot-afford-another-reset-joam40zk0w/",
-    "source": "Bangor Daily News"
-  },
-  {
-    "title": "Lewiston girls basketball ekes out win over Messalonskee",
-    "link": "https://www.pressherald.com/2026/12/18/lewiston-girls-basketball-ekes-out-win-over-messalonskee/",
-    "source": "Portland Press Herald"
-  },
-  {
-    "title": "Could the Stellar’s sea eagle make a return visit to Maine?",
-    "link": "https://www.pressherald.com/2026/12/19/could-the-stellars-sea-eagle-make-a-return-visit-to-maine/",
-    "source": "Portland Press Herald"
   },
   {
     "title": "Maine panel offers regulations for new Maine data centers",
@@ -35,8 +10,23 @@
     "source": "Maine Public"
   },
   {
-    "title": "Solar panels and a grass roof keep this $440K Maine Earthship off the grid",
-    "link": "https://www.bangordailynews.com/2026/12/19/business/business-housing/maine-earthship-off-grid-home-for-sale-joam40zk0w/",
+    "title": "Maine House progressives question transfer of efficiency funding to heating subsidies",
+    "link": "https://www.mainepublic.org/climate/2026-12-15/maine-house-progressives-question-transfer-of-efficiency-funding-to-heating-subsidies",
+    "source": "Maine Public"
+  },
+  {
+    "title": "New stadium would enhance Portland’s waterfront, not hurt it &#124; Opinion",
+    "link": "https://www.pressherald.com/2026/12/19/new-stadium-would-enhance-portlands-waterfront-not-hurt-it-opinion/",
+    "source": "Portland Press Herald"
+  },
+  {
+    "title": "Rising child care costs lead Maine parents to ask Press Herald Toy Fund for help",
+    "link": "https://www.pressherald.com/2026/12/19/rising-child-care-costs-lead-maine-parents-to-ask-press-herald-toy-fund-for-help/",
+    "source": "Portland Press Herald"
+  },
+  {
+    "title": "Trump’s Christmas Carol",
+    "link": "https://www.bangordailynews.com/2026/12/19/opinion/danby-ink/trumps-christmas-carol/",
     "source": "Bangor Daily News"
   },
   {
@@ -45,19 +35,14 @@
     "source": "Bangor Daily News"
   },
   {
-    "title": "Jayson Tatum leads Celtics to 8th straight win",
-    "link": "https://www.pressherald.com/2026/12/18/jayson-tatum-leads-celtics-to-8th-straight-win/",
-    "source": "Portland Press Herald"
-  },
-  {
-    "title": "Maine House progressives question transfer of efficiency funding to heating subsidies",
-    "link": "https://www.mainepublic.org/climate/2026-12-15/maine-house-progressives-question-transfer-of-efficiency-funding-to-heating-subsidies",
-    "source": "Maine Public"
-  },
-  {
-    "title": "There are many unanswered PFAS questions at the Juniper Ridge Landfill",
-    "link": "https://www.bangordailynews.com/2026/12/19/opinion/opinion-contributor/unanswered-pfas-questions-juniper-ridge-landfill-joam40zk0w/",
+    "title": "How dreary would be the world if there were no Santa Claus",
+    "link": "https://www.bangordailynews.com/2026/12/19/opinion/editorials/how-dreary-would-be-the-world-if-there-were-no-santa-claus-12-joam40zk0w/",
     "source": "Bangor Daily News"
+  },
+  {
+    "title": "Maddox Meas leads Portland boys basketball past Windham in early-season test",
+    "link": "https://www.pressherald.com/2026/12/18/maddox-meas-leads-portland-boys-basketball-past-windham-in-early-season-test/",
+    "source": "Portland Press Herald"
   },
   {
     "title": "Praising compromise, Susan Collins bids farewell to US Senate",
@@ -65,13 +50,28 @@
     "source": "Maine Public"
   },
   {
+    "title": "Bangor&#8217;s schools cannot afford another reset",
+    "link": "https://www.bangordailynews.com/2026/12/19/opinion/opinion-contributor/bangor-schools-cannot-afford-another-reset-joam40zk0w/",
+    "source": "Bangor Daily News"
+  },
+  {
+    "title": "Solar panels and a grass roof keep this $440K Maine Earthship off the grid",
+    "link": "https://www.bangordailynews.com/2026/12/19/business/business-housing/maine-earthship-off-grid-home-for-sale-joam40zk0w/",
+    "source": "Bangor Daily News"
+  },
+  {
     "title": "King bill seeks to hold AI developers liable if models used in cyberattacks",
     "link": "https://www.mainepublic.org/politics/2026-12-18/king-bill-seeks-to-hold-ai-developers-liable-if-models-used-in-cyberattacks",
     "source": "Maine Public"
   },
   {
-    "title": "How dreary would be the world if there were no Santa Claus",
-    "link": "https://www.bangordailynews.com/2026/12/19/opinion/editorials/how-dreary-would-be-the-world-if-there-were-no-santa-claus-12-joam40zk0w/",
-    "source": "Bangor Daily News"
+    "title": "Portland’s working waterfront is under attack again &#124; Opinion",
+    "link": "https://www.pressherald.com/2026/12/19/portlands-working-waterfront-is-under-attack-again-opinion/",
+    "source": "Portland Press Herald"
+  },
+  {
+    "title": "Could the Stellar’s sea eagle make a return visit to Maine?",
+    "link": "https://www.pressherald.com/2026/12/19/could-the-stellars-sea-eagle-make-a-return-visit-to-maine/",
+    "source": "Portland Press Herald"
   }
 ]
