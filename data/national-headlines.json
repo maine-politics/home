@@ -1,27 +1,12 @@
 [
   {
-    "title": "4 million Americans have no vote in Congress. Who represents them?",
-    "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-    "source": "NPR Politics"
-  },
-  {
-    "title": "Politics chat: Republicans break with Trump on the Epstein files",
-    "link": "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files",
-    "source": "NPR Politics"
-  },
-  {
-    "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-    "source": "NPR Politics"
-  },
-  {
-    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-    "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-    "source": "NPR Politics"
-  },
-  {
     "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
     "link": "https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/",
+    "source": "The Hill"
+  },
+  {
+    "title": "GOP rep on potential US operations in Cuba: &#039;I&#039;ll leave that to Marco Rubio&#039;",
+    "link": "https://thehill.com/homenews/house/6293911-mike-haridopolos-cuba-marco-rubio/",
     "source": "The Hill"
   },
   {
@@ -30,8 +15,13 @@
     "source": "NPR Politics"
   },
   {
-    "title": "Dingell criticizes Newsom over understanding of politics",
-    "link": "https://thehill.com/homenews/house/6293756-debbie-dingell-criticizes-gavin-newsom-presidential-run/",
+    "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+    "source": "NPR Politics"
+  },
+  {
+    "title": "Medicare will soon count the nursing home falls that end in the hospital, reported or not",
+    "link": "https://thehill.com/opinion/healthcare/6293926-cms-to-update-nursing-home-falls/",
     "source": "The Hill"
   },
   {
@@ -40,13 +30,8 @@
     "source": "The Hill"
   },
   {
-    "title": "This week on the Hill: House holds last votes of the year",
-    "link": "https://thehill.com/newsletters/this-week-on-the-hill/6292446-house-scheduled-ai-chip-votes/",
-    "source": "The Hill"
-  },
-  {
-    "title": "Senate burns the midnight oil in last gasp of 119th Congress",
-    "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+    "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
     "source": "NPR Politics"
   },
   {
@@ -55,8 +40,23 @@
     "source": "The Hill"
   },
   {
-    "title": "Democrats, after huge midterm victories, worry about over-promising to voters",
-    "link": "https://thehill.com/the-120/6292210-democrats-house-senate-plans/",
+    "title": "Politics chat: Republicans break with Trump on the Epstein files",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files",
+    "source": "NPR Politics"
+  },
+  {
+    "title": "Trump calls lame-duck period one of history&#039;s &#039;most productive Legislative Sessions&#039;",
+    "link": "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/",
     "source": "The Hill"
+  },
+  {
+    "title": "4 million Americans have no vote in Congress. Who represents them?",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "source": "NPR Politics"
+  },
+  {
+    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+    "source": "NPR Politics"
   }
 ]
