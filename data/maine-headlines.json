@@ -1,63 +1,8 @@
 [
   {
-    "title": "Maine PUC signs off on northern Maine wind power deals",
-    "link": "https://www.mainepublic.org/climate/2026-12-22/maine-puc-signs-off-on-northern-maine-wind-power-deals",
-    "source": "Maine Public"
-  },
-  {
-    "title": "Six sports programs at UMaine could be impacted by new college sports regulations",
-    "link": "https://www.mainepublic.org/sports/2026-12-22/six-sports-programs-at-umaine-could-be-impacted-by-new-college-sports-regulations",
-    "source": "Maine Public"
-  },
-  {
-    "title": "Christmas storm has hit Maine with winds gusting up to 72 mph",
-    "link": "https://www.bangordailynews.com/2026/12/25/weather/maine-christmas-2026-storms-wind-reports/",
-    "source": "BDN"
-  },
-  {
     "title": "Where is the flood risk highest in Maine this Christmas?",
-    "link": "https://www.pressherald.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
-    "source": "Press Herald"
-  },
-  {
-    "title": "1 dead in Canton crash",
-    "link": "https://www.sunjournal.com/2026/12/24/one-dead-in-canton-crash-2/",
-    "source": "Sun Journal"
-  },
-  {
-    "title": "Morning Update: What you need to know in Maine today",
-    "link": "https://www.bangordailynews.com/2026/12/25/morning-update/maine-news-morning-update-december-25-2026/",
-    "source": "BDN"
-  },
-  {
-    "title": "Who made the tin foil sculptures scattered across Portland?",
-    "link": "https://www.pressherald.com/2026/12/25/who-made-the-tin-foil-sculptures-scattered-across-portland/",
-    "source": "Press Herald"
-  },
-  {
-    "title": "Baseball needs unions just as much as the rest of us &#124; Letter",
-    "link": "https://www.centralmaine.com/2026/12/24/baseball-needs-unions-just-as-much-as-the-rest-of-us-letter/",
+    "link": "https://www.centralmaine.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
     "source": "Kennebec Journal"
-  },
-  {
-    "title": "Owner of Gorham fiber mill dies. For herself and others, she never stopped spinning new passions.",
-    "link": "https://www.pressherald.com/2026/12/24/owner-of-gorham-fiber-mill-dies-for-herself-and-others-she-never-stopped-spinning-new-passions/",
-    "source": "Press Herald"
-  },
-  {
-    "title": "Maine fishermen celebrate passage of Farm Bill",
-    "link": "https://www.mainepublic.org/business-and-economy/2026-12-22/maine-fishermen-celebrate-passage-of-farm-bill",
-    "source": "Maine Public"
-  },
-  {
-    "title": "Where is the flood risk highest in Maine this Christmas?",
-    "link": "https://www.sunjournal.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
-    "source": "Sun Journal"
-  },
-  {
-    "title": "Solar company appeals Dixfield building permit over plans for data center",
-    "link": "https://www.sunjournal.com/2026/12/24/solar-company-appeals-dixfield-building-permit-over-plans-for-data-center/",
-    "source": "Sun Journal"
   },
   {
     "title": "Hannah Pingree names four more cabinet nominees",
@@ -65,13 +10,68 @@
     "source": "Maine Public"
   },
   {
-    "title": "Christmas storm has poured 3 inches of rain over Bangor so far",
-    "link": "https://www.bangordailynews.com/2026/12/25/weather/maine-christmas-2026-rainfall-totals/",
+    "title": "Mexico Select Board opts for 4-year revaluation of town properties",
+    "link": "https://www.sunjournal.com/2026/12/24/mexico-select-board-opts-for-4-year-revaluation-of-town-properties/",
+    "source": "Sun Journal"
+  },
+  {
+    "title": "1 dead in Canton crash",
+    "link": "https://www.sunjournal.com/2026/12/24/one-dead-in-canton-crash-2/",
+    "source": "Sun Journal"
+  },
+  {
+    "title": "Baseball needs unions just as much as the rest of us &#124; Letter",
+    "link": "https://www.centralmaine.com/2026/12/24/baseball-needs-unions-just-as-much-as-the-rest-of-us-letter/",
+    "source": "Kennebec Journal"
+  },
+  {
+    "title": "Six sports programs at UMaine could be impacted by new college sports regulations",
+    "link": "https://www.mainepublic.org/sports/2026-12-22/six-sports-programs-at-umaine-could-be-impacted-by-new-college-sports-regulations",
+    "source": "Maine Public"
+  },
+  {
+    "title": "Maine fishermen celebrate passage of Farm Bill",
+    "link": "https://www.mainepublic.org/business-and-economy/2026-12-22/maine-fishermen-celebrate-passage-of-farm-bill",
+    "source": "Maine Public"
+  },
+  {
+    "title": "Solar company appeals Dixfield building permit over plans for data center",
+    "link": "https://www.sunjournal.com/2026/12/24/solar-company-appeals-dixfield-building-permit-over-plans-for-data-center/",
+    "source": "Sun Journal"
+  },
+  {
+    "title": "Who made the tin foil sculptures scattered across Portland?",
+    "link": "https://www.pressherald.com/2026/12/25/who-made-the-tin-foil-sculptures-scattered-across-portland/",
+    "source": "Press Herald"
+  },
+  {
+    "title": "Owner of Gorham fiber mill dies. For herself and others, she never stopped spinning new passions.",
+    "link": "https://www.pressherald.com/2026/12/24/owner-of-gorham-fiber-mill-dies-for-herself-and-others-she-never-stopped-spinning-new-passions/",
+    "source": "Press Herald"
+  },
+  {
+    "title": "Storms continue interrupting travel as the holidays provide no break from winter&#8217;s grasp",
+    "link": "https://www.bangordailynews.com/2026/12/25/nation/storms-continue-interrupting-travel-as-the-holidays-provide-no-break-from-winters-grasp/",
+    "source": "BDN"
+  },
+  {
+    "title": "More than 9K without power in Bangor on Christmas",
+    "link": "https://www.bangordailynews.com/2026/12/25/bangor/bangor-environment/bangor-maine-christmas-2026-power-outages-versant/",
     "source": "BDN"
   },
   {
     "title": "Christmas storm brings flooding and power outages to Maine",
     "link": "https://www.centralmaine.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/",
     "source": "Kennebec Journal"
+  },
+  {
+    "title": "Where is the flood risk highest in Maine this Christmas?",
+    "link": "https://www.sunjournal.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
+    "source": "Sun Journal"
+  },
+  {
+    "title": "Christmas storm brings flooding and power outages to Maine",
+    "link": "https://www.pressherald.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/",
+    "source": "Press Herald"
   }
 ]
