@@ -1,38 +1,8 @@
 [
   {
-    "title": "Maine fishermen celebrate passage of Farm Bill",
-    "link": "https://www.mainepublic.org/business-and-economy/2026-12-22/maine-fishermen-celebrate-passage-of-farm-bill",
-    "source": "Maine Public"
-  },
-  {
-    "title": "Visa executive working at FIFA World Cup says hotel won&#8217;t pay for losing $100,000 in jewelry",
-    "link": "https://www.bangordailynews.com/2026/12/25/nation/visa-executive-working-at-fifa-world-cup-says-hotel-wont-pay-for-losing-100000-in-jewelry/",
-    "source": "BDN"
-  },
-  {
-    "title": "Mexico Select Board opts for 4-year revaluation of town properties",
-    "link": "https://www.sunjournal.com/2026/12/24/mexico-select-board-opts-for-4-year-revaluation-of-town-properties/",
+    "title": "Where is the flood risk highest in Maine this Christmas?",
+    "link": "https://www.sunjournal.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
     "source": "Sun Journal"
-  },
-  {
-    "title": "Varsity Maine Football Player of the Year: Lucas Klehn, Bonny Eagle",
-    "link": "https://www.centralmaine.com/2026/12/24/varsity-maine-football-player-of-the-year-lucas-klehn-bonny-eagle/",
-    "source": "Kennebec Journal"
-  },
-  {
-    "title": "Storm flooding forces downtown Bangor coffee shop to close",
-    "link": "https://www.bangordailynews.com/2026/12/25/bangor/bangor-business/bangor-maine-christmas-storm-flooding-chimera-coffee-closed/",
-    "source": "BDN"
-  },
-  {
-    "title": "Baseball needs unions just as much as the rest of us &#124; Letter",
-    "link": "https://www.centralmaine.com/2026/12/24/baseball-needs-unions-just-as-much-as-the-rest-of-us-letter/",
-    "source": "Kennebec Journal"
-  },
-  {
-    "title": "Christmas storm brings flooding and power outages to Maine",
-    "link": "https://www.centralmaine.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/",
-    "source": "Kennebec Journal"
   },
   {
     "title": "Hannah Pingree names four more cabinet nominees",
@@ -45,24 +15,24 @@
     "source": "Maine Public"
   },
   {
-    "title": "Solar company appeals Dixfield building permit over plans for data center",
-    "link": "https://www.sunjournal.com/2026/12/24/solar-company-appeals-dixfield-building-permit-over-plans-for-data-center/",
-    "source": "Sun Journal"
+    "title": "Christmas storm departs, though some rivers won’t peak until midnight",
+    "link": "https://www.centralmaine.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/",
+    "source": "Kennebec Journal"
   },
   {
-    "title": "Celtics rout Heat, extending winning streak",
-    "link": "https://www.pressherald.com/2026/12/25/celtics-rout-heat-extending-winning-streak/",
-    "source": "Press Herald"
+    "title": "Maine fishermen celebrate passage of Farm Bill",
+    "link": "https://www.mainepublic.org/business-and-economy/2026-12-22/maine-fishermen-celebrate-passage-of-farm-bill",
+    "source": "Maine Public"
   },
   {
-    "title": "Where is the flood risk highest in Maine this Christmas?",
-    "link": "https://www.pressherald.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
-    "source": "Press Herald"
-  },
-  {
-    "title": "An entire coastal Maine town is still in the dark on Christmas",
-    "link": "https://www.bangordailynews.com/2026/12/25/hancock/hancock-environment/lamoine-maine-christmas-2026-storm-power-outages/",
+    "title": "Bangor Area Homeless Shelter inspires community through Christmas meals",
+    "link": "https://www.bangordailynews.com/2026/12/25/bangor/bangor-business/bangor-area-homeless-shelter-inspires-community-through-christmas-meals/",
     "source": "BDN"
+  },
+  {
+    "title": "A slow Christmas inside Scarborough’s Oak Hill fire station",
+    "link": "https://www.pressherald.com/2026/12/25/a-slow-christmas-inside-scarboroughs-oak-hill-fire-station/",
+    "source": "Press Herald"
   },
   {
     "title": "Six sports programs at UMaine could be impacted by new college sports regulations",
@@ -70,8 +40,38 @@
     "source": "Maine Public"
   },
   {
-    "title": "1 dead in Canton crash",
-    "link": "https://www.sunjournal.com/2026/12/24/one-dead-in-canton-crash-2/",
+    "title": "Woman killed in Mars Hill fire",
+    "link": "https://www.bangordailynews.com/2026/12/25/aroostook/aroostook-police-courts/woman-killed-in-mars-hill-fire/",
+    "source": "BDN"
+  },
+  {
+    "title": "Storm flooding forces downtown Bangor coffee shop to close",
+    "link": "https://www.bangordailynews.com/2026/12/25/bangor/bangor-business/bangor-maine-christmas-storm-flooding-chimera-coffee-closed/",
+    "source": "BDN"
+  },
+  {
+    "title": "Where is the flood risk highest in Maine this Christmas?",
+    "link": "https://www.centralmaine.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
+    "source": "Kennebec Journal"
+  },
+  {
+    "title": "An entire coastal Maine town is still in the dark on Christmas",
+    "link": "https://www.bangordailynews.com/2026/12/25/hancock/hancock-environment/lamoine-maine-christmas-2026-storm-power-outages/",
+    "source": "BDN"
+  },
+  {
+    "title": "Celtics rout Heat, extend winning streak",
+    "link": "https://www.sunjournal.com/2026/12/25/celtics-rout-heat-extending-winning-streak/",
+    "source": "Sun Journal"
+  },
+  {
+    "title": "Celtics rout Heat, extend winning streak",
+    "link": "https://www.pressherald.com/2026/12/25/celtics-rout-heat-extending-winning-streak/",
+    "source": "Press Herald"
+  },
+  {
+    "title": "Mexico Select Board opts for 4-year revaluation of town properties",
+    "link": "https://www.sunjournal.com/2026/12/24/mexico-select-board-opts-for-4-year-revaluation-of-town-properties/",
     "source": "Sun Journal"
   }
 ]
