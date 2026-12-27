@@ -1,33 +1,8 @@
 [
   {
-    "title": "Cornyn launches a Substack as he prepares to exit Senate",
-    "link": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
+    "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+    "link": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/",
     "source": "The Hill"
-  },
-  {
-    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-    "source": "NPR Politics"
-  },
-  {
-    "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
-    "link": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
-    "source": "The Hill"
-  },
-  {
-    "title": "Bannon on possible Cuba operation: &#039;MAGA supporters have seen enough wars&#039;",
-    "link": "https://thehill.com/media/6302774-bannon-warns-trump-cuba-action/",
-    "source": "The Hill"
-  },
-  {
-    "title": "Ahead of 2028, Vance navigates the VP trap",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-    "source": "NPR Politics"
-  },
-  {
-    "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
-    "source": "NPR Politics"
   },
   {
     "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
@@ -40,14 +15,19 @@
     "source": "NPR Politics"
   },
   {
-    "title": "40 percent of Americans would prefer a presidential candidate who doesn&#039;t use AI: Poll",
-    "link": "https://thehill.com/blogs/ballot-box/polls/6302781-americans-prefer-non-ai-presidential-candidates/",
+    "title": "Ahead of 2028, Vance navigates the VP trap",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+    "source": "NPR Politics"
+  },
+  {
+    "title": "Cornyn launches a Substack as he prepares to exit Senate",
+    "link": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
     "source": "The Hill"
   },
   {
-    "title": "Texas state Rep. wins reelection by 5 votes after recount",
-    "link": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/",
-    "source": "The Hill"
+    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "source": "NPR Politics"
   },
   {
     "title": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
@@ -58,5 +38,25 @@
     "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
     "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
     "source": "NPR Politics"
+  },
+  {
+    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "source": "NPR Politics"
+  },
+  {
+    "title": "US raises pressure on Cuba amid signs of possible military action",
+    "link": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
+    "source": "The Hill"
+  },
+  {
+    "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
+    "link": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
+    "source": "The Hill"
+  },
+  {
+    "title": "Texas state Rep. wins reelection by 5 votes after recount",
+    "link": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/",
+    "source": "The Hill"
   }
 ]
